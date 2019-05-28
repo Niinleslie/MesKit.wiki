@@ -1,4 +1,4 @@
-#### Prepare input files
+## Prepare input files
 To analyse with our packages you need to provide a set of input files, including:
 - Necessary details of samples;
 - Mutation information (MAF files);
@@ -6,7 +6,7 @@ To analyse with our packages you need to provide a set of input files, including
 
 Here we give examples of details of samples and MAF files. And others you should prepare contain the output tables of Pyclone analysis (```clusters.tsv``` and ```loci.tsv``` for cluster and locus specific information).
  
-##### Information of samples
+#### Information of samples
 > It should contain the sampleID, patientID, lesion and time.
  
  |  sample  |  patient |  lesion |  time  |
@@ -17,7 +17,7 @@ Here we give examples of details of samples and MAF files. And others you should
  |311252-TC2 | 311252 |  TC  |     -   |
  
  
-##### The MAF files
+#### The MAF files
 | Hugo_Symbol|	Chromosome | Start_Position |	End_Position |	Variant_Classification | Variant_Type |	Reference_Allele |	Tumor_Seq_Allele1 | Tumor_Seq_Allele2 |	Ref_allele_depth |	Alt_allele_depth |	VAF	| CDS_Change	| Protein_Change |	Tumor_Sample_Barcode |
 |:-----| :------| :------ | :----- | :------ | :----- | :---- | :-----| :----- | :----- | :-------| :---- | :-----| :----- | :----- |
 | LOC729737| 1 | 135207 |	135207	| RNA |	SNP |	C | C |	G |	40	| 4 | 0.0909 | NA |	NA | 311252-S |
